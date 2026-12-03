@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.streamlit/secrets.toml
+data/processed/*
+data/synthetic/*
+models/*
+reports/figures/*
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+!models/.gitkeep
+!reports/figures/.gitkeep

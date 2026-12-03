@@ -1,5 +1,7 @@
 # People Signal
 
+> Полная сборка переноса для просмотра: код и все подготовленные документы в одной ветке `migration/full-preview`. Эта ветка не используется для сдачи или общего слияния в main. Приёмка идёт отдельно: [прототип №3](https://github.com/hrtech2026/team-other-07/pull/3), [AS-IS №4](https://github.com/hrtech2026/team-other-07/pull/4), [TO-BE №5](https://github.com/hrtech2026/team-other-07/pull/5), [требования №6](https://github.com/hrtech2026/team-other-07/pull/6). Этапы 3–4 пока зависимые черновики, их переводят на main после принятия предыдущего этапа.
+
 **Трек:** Прочее  
 **Группа:** 26.М01-нето-пу  
 **Команда:** 07  

@@ -23,7 +23,7 @@ People Signal помогает HR и руководителю разбирать
 | Документ | Этап | Ответственный | Состояние |
 |---|---|---|---|
 | [01_problem.md](docs/01_problem.md) | Проблематизация | Аналитик | перенесён из прежних материалов, требуется ревью |
-| [02_asis_analysis.md](docs/02_asis_analysis.md) | AS-IS | Аналитик | шаблон, далее перенос из Word и схем |
+| [02_asis_analysis.md](docs/02_asis_analysis.md) | AS-IS | Аналитик | перенесён из Word и схем, требуется ревью |
 | [03_tobe_architecture.md](docs/03_tobe_architecture.md) | TO-BE и HITL | Архитектор | шаблон, далее перенос прежнего TO-BE |
 | [04_requirements.md](docs/04_requirements.md) | Требования | Команда | шаблон, далее перенос требований |
 

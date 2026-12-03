@@ -1,0 +1,14 @@
+{
+  "dataset_name": "Synthetic demonstration KPI history",
+  "source": "Generated locally with NumPy; no observed KPI source exists in IBM dataset",
+  "seed": 20261111,
+  "months": 6,
+  "employee_count": 1470,
+  "rows": 8820,
+  "period_start": "2026-01",
+  "period_end": "2026-06",
+  "join_key": "employee_id equals IBM EmployeeNumber solely to display a demo series on a profile",
+  "target_used": false,
+  "model_training_allowed": false,
+  "disclaimer": "All values are synthetic and randomly generated; they do not represent observed employee performance and are not evidence of attrition prediction."
+}

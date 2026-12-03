@@ -1,0 +1,789 @@
+{
+  "source_file": "WA_Fn-UseC_-HR-Employee-Attrition.csv",
+  "source_sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+  "rows": 1470,
+  "columns": 35,
+  "column_names": [
+    "Age",
+    "Attrition",
+    "BusinessTravel",
+    "DailyRate",
+    "Department",
+    "DistanceFromHome",
+    "Education",
+    "EducationField",
+    "EmployeeCount",
+    "EmployeeNumber",
+    "EnvironmentSatisfaction",
+    "Gender",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobRole",
+    "JobSatisfaction",
+    "MaritalStatus",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "Over18",
+    "OverTime",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StandardHours",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "dtypes": {
+    "Age": "int64",
+    "Attrition": "object",
+    "BusinessTravel": "object",
+    "DailyRate": "int64",
+    "Department": "object",
+    "DistanceFromHome": "int64",
+    "Education": "int64",
+    "EducationField": "object",
+    "EmployeeCount": "int64",
+    "EmployeeNumber": "int64",
+    "EnvironmentSatisfaction": "int64",
+    "Gender": "object",
+    "HourlyRate": "int64",
+    "JobInvolvement": "int64",
+    "JobLevel": "int64",
+    "JobRole": "object",
+    "JobSatisfaction": "int64",
+    "MaritalStatus": "object",
+    "MonthlyIncome": "int64",
+    "MonthlyRate": "int64",
+    "NumCompaniesWorked": "int64",
+    "Over18": "object",
+    "OverTime": "object",
+    "PercentSalaryHike": "int64",
+    "PerformanceRating": "int64",
+    "RelationshipSatisfaction": "int64",
+    "StandardHours": "int64",
+    "StockOptionLevel": "int64",
+    "TotalWorkingYears": "int64",
+    "TrainingTimesLastYear": "int64",
+    "WorkLifeBalance": "int64",
+    "YearsAtCompany": "int64",
+    "YearsInCurrentRole": "int64",
+    "YearsSinceLastPromotion": "int64",
+    "YearsWithCurrManager": "int64"
+  },
+  "missing_by_column": {
+    "Age": 0,
+    "Attrition": 0,
+    "BusinessTravel": 0,
+    "DailyRate": 0,
+    "Department": 0,
+    "DistanceFromHome": 0,
+    "Education": 0,
+    "EducationField": 0,
+    "EmployeeCount": 0,
+    "EmployeeNumber": 0,
+    "EnvironmentSatisfaction": 0,
+    "Gender": 0,
+    "HourlyRate": 0,
+    "JobInvolvement": 0,
+    "JobLevel": 0,
+    "JobRole": 0,
+    "JobSatisfaction": 0,
+    "MaritalStatus": 0,
+    "MonthlyIncome": 0,
+    "MonthlyRate": 0,
+    "NumCompaniesWorked": 0,
+    "Over18": 0,
+    "OverTime": 0,
+    "PercentSalaryHike": 0,
+    "PerformanceRating": 0,
+    "RelationshipSatisfaction": 0,
+    "StandardHours": 0,
+    "StockOptionLevel": 0,
+    "TotalWorkingYears": 0,
+    "TrainingTimesLastYear": 0,
+    "WorkLifeBalance": 0,
+    "YearsAtCompany": 0,
+    "YearsInCurrentRole": 0,
+    "YearsSinceLastPromotion": 0,
+    "YearsWithCurrManager": 0
+  },
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "target_counts": {
+    "No": 1233,
+    "Yes": 237
+  },
+  "target_percent": {
+    "No": 83.88,
+    "Yes": 16.12
+  },
+  "numeric_summary": {
+    "Age": {
+      "count": 1470.0,
+      "mean": 36.924,
+      "std": 9.135,
+      "min": 18.0,
+      "25%": 30.0,
+      "50%": 36.0,
+      "75%": 43.0,
+      "max": 60.0
+    },
+    "DailyRate": {
+      "count": 1470.0,
+      "mean": 802.486,
+      "std": 403.509,
+      "min": 102.0,
+      "25%": 465.0,
+      "50%": 802.0,
+      "75%": 1157.0,
+      "max": 1499.0
+    },
+    "DistanceFromHome": {
+      "count": 1470.0,
+      "mean": 9.193,
+      "std": 8.107,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 7.0,
+      "75%": 14.0,
+      "max": 29.0
+    },
+    "Education": {
+      "count": 1470.0,
+      "mean": 2.913,
+      "std": 1.024,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 5.0
+    },
+    "EmployeeCount": {
+      "count": 1470.0,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "EmployeeNumber": {
+      "count": 1470.0,
+      "mean": 1024.865,
+      "std": 602.024,
+      "min": 1.0,
+      "25%": 491.25,
+      "50%": 1020.5,
+      "75%": 1555.75,
+      "max": 2068.0
+    },
+    "EnvironmentSatisfaction": {
+      "count": 1470.0,
+      "mean": 2.722,
+      "std": 1.093,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 4.0
+    },
+    "HourlyRate": {
+      "count": 1470.0,
+      "mean": 65.891,
+      "std": 20.329,
+      "min": 30.0,
+      "25%": 48.0,
+      "50%": 66.0,
+      "75%": 83.75,
+      "max": 100.0
+    },
+    "JobInvolvement": {
+      "count": 1470.0,
+      "mean": 2.73,
+      "std": 0.712,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 4.0
+    },
+    "JobLevel": {
+      "count": 1470.0,
+      "mean": 2.064,
+      "std": 1.107,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "max": 5.0
+    },
+    "JobSatisfaction": {
+      "count": 1470.0,
+      "mean": 2.729,
+      "std": 1.103,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 4.0
+    },
+    "MonthlyIncome": {
+      "count": 1470.0,
+      "mean": 6502.931,
+      "std": 4707.957,
+      "min": 1009.0,
+      "25%": 2911.0,
+      "50%": 4919.0,
+      "75%": 8379.0,
+      "max": 19999.0
+    },
+    "MonthlyRate": {
+      "count": 1470.0,
+      "mean": 14313.103,
+      "std": 7117.786,
+      "min": 2094.0,
+      "25%": 8047.0,
+      "50%": 14235.5,
+      "75%": 20461.5,
+      "max": 26999.0
+    },
+    "NumCompaniesWorked": {
+      "count": 1470.0,
+      "mean": 2.693,
+      "std": 2.498,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 4.0,
+      "max": 9.0
+    },
+    "PercentSalaryHike": {
+      "count": 1470.0,
+      "mean": 15.21,
+      "std": 3.66,
+      "min": 11.0,
+      "25%": 12.0,
+      "50%": 14.0,
+      "75%": 18.0,
+      "max": 25.0
+    },
+    "PerformanceRating": {
+      "count": 1470.0,
+      "mean": 3.154,
+      "std": 0.361,
+      "min": 3.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 4.0
+    },
+    "RelationshipSatisfaction": {
+      "count": 1470.0,
+      "mean": 2.712,
+      "std": 1.081,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 4.0
+    },
+    "StandardHours": {
+      "count": 1470.0,
+      "mean": 80.0,
+      "std": 0.0,
+      "min": 80.0,
+      "25%": 80.0,
+      "50%": 80.0,
+      "75%": 80.0,
+      "max": 80.0
+    },
+    "StockOptionLevel": {
+      "count": 1470.0,
+      "mean": 0.794,
+      "std": 0.852,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 3.0
+    },
+    "TotalWorkingYears": {
+      "count": 1470.0,
+      "mean": 11.28,
+      "std": 7.781,
+      "min": 0.0,
+      "25%": 6.0,
+      "50%": 10.0,
+      "75%": 15.0,
+      "max": 40.0
+    },
+    "TrainingTimesLastYear": {
+      "count": 1470.0,
+      "mean": 2.799,
+      "std": 1.289,
+      "min": 0.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 6.0
+    },
+    "WorkLifeBalance": {
+      "count": 1470.0,
+      "mean": 2.761,
+      "std": 0.706,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 4.0
+    },
+    "YearsAtCompany": {
+      "count": 1470.0,
+      "mean": 7.008,
+      "std": 6.127,
+      "min": 0.0,
+      "25%": 3.0,
+      "50%": 5.0,
+      "75%": 9.0,
+      "max": 40.0
+    },
+    "YearsInCurrentRole": {
+      "count": 1470.0,
+      "mean": 4.229,
+      "std": 3.623,
+      "min": 0.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 7.0,
+      "max": 18.0
+    },
+    "YearsSinceLastPromotion": {
+      "count": 1470.0,
+      "mean": 2.188,
+      "std": 3.222,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 3.0,
+      "max": 15.0
+    },
+    "YearsWithCurrManager": {
+      "count": 1470.0,
+      "mean": 4.123,
+      "std": 3.568,
+      "min": 0.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 7.0,
+      "max": 17.0
+    }
+  },
+  "numeric_ranges": {
+    "Age": {
+      "min": 18,
+      "max": 60,
+      "unique": 43
+    },
+    "DailyRate": {
+      "min": 102,
+      "max": 1499,
+      "unique": 886
+    },
+    "DistanceFromHome": {
+      "min": 1,
+      "max": 29,
+      "unique": 29
+    },
+    "Education": {
+      "min": 1,
+      "max": 5,
+      "unique": 5
+    },
+    "EmployeeCount": {
+      "min": 1,
+      "max": 1,
+      "unique": 1
+    },
+    "EmployeeNumber": {
+      "min": 1,
+      "max": 2068,
+      "unique": 1470
+    },
+    "EnvironmentSatisfaction": {
+      "min": 1,
+      "max": 4,
+      "unique": 4
+    },
+    "HourlyRate": {
+      "min": 30,
+      "max": 100,
+      "unique": 71
+    },
+    "JobInvolvement": {
+      "min": 1,
+      "max": 4,
+      "unique": 4
+    },
+    "JobLevel": {
+      "min": 1,
+      "max": 5,
+      "unique": 5
+    },
+    "JobSatisfaction": {
+      "min": 1,
+      "max": 4,
+      "unique": 4
+    },
+    "MonthlyIncome": {
+      "min": 1009,
+      "max": 19999,
+      "unique": 1349
+    },
+    "MonthlyRate": {
+      "min": 2094,
+      "max": 26999,
+      "unique": 1427
+    },
+    "NumCompaniesWorked": {
+      "min": 0,
+      "max": 9,
+      "unique": 10
+    },
+    "PercentSalaryHike": {
+      "min": 11,
+      "max": 25,
+      "unique": 15
+    },
+    "PerformanceRating": {
+      "min": 3,
+      "max": 4,
+      "unique": 2
+    },
+    "RelationshipSatisfaction": {
+      "min": 1,
+      "max": 4,
+      "unique": 4
+    },
+    "StandardHours": {
+      "min": 80,
+      "max": 80,
+      "unique": 1
+    },
+    "StockOptionLevel": {
+      "min": 0,
+      "max": 3,
+      "unique": 4
+    },
+    "TotalWorkingYears": {
+      "min": 0,
+      "max": 40,
+      "unique": 40
+    },
+    "TrainingTimesLastYear": {
+      "min": 0,
+      "max": 6,
+      "unique": 7
+    },
+    "WorkLifeBalance": {
+      "min": 1,
+      "max": 4,
+      "unique": 4
+    },
+    "YearsAtCompany": {
+      "min": 0,
+      "max": 40,
+      "unique": 37
+    },
+    "YearsInCurrentRole": {
+      "min": 0,
+      "max": 18,
+      "unique": 19
+    },
+    "YearsSinceLastPromotion": {
+      "min": 0,
+      "max": 15,
+      "unique": 16
+    },
+    "YearsWithCurrManager": {
+      "min": 0,
+      "max": 17,
+      "unique": 18
+    }
+  },
+  "categorical_cardinality": {
+    "Attrition": 2,
+    "BusinessTravel": 3,
+    "Department": 3,
+    "EducationField": 6,
+    "Gender": 2,
+    "JobRole": 9,
+    "MaritalStatus": 3,
+    "Over18": 1,
+    "OverTime": 2
+  },
+  "categorical_top_values": {
+    "Attrition": {
+      "No": 1233,
+      "Yes": 237
+    },
+    "BusinessTravel": {
+      "Travel_Rarely": 1043,
+      "Travel_Frequently": 277,
+      "Non-Travel": 150
+    },
+    "Department": {
+      "Research & Development": 961,
+      "Sales": 446,
+      "Human Resources": 63
+    },
+    "EducationField": {
+      "Life Sciences": 606,
+      "Medical": 464,
+      "Marketing": 159,
+      "Technical Degree": 132,
+      "Other": 82,
+      "Human Resources": 27
+    },
+    "Gender": {
+      "Male": 882,
+      "Female": 588
+    },
+    "JobRole": {
+      "Sales Executive": 326,
+      "Research Scientist": 292,
+      "Laboratory Technician": 259,
+      "Manufacturing Director": 145,
+      "Healthcare Representative": 131,
+      "Manager": 102,
+      "Sales Representative": 83,
+      "Research Director": 80,
+      "Human Resources": 52
+    },
+    "MaritalStatus": {
+      "Married": 673,
+      "Single": 470,
+      "Divorced": 327
+    },
+    "Over18": {
+      "Y": 1470
+    },
+    "OverTime": {
+      "No": 1054,
+      "Yes": 416
+    }
+  },
+  "constant_columns": [
+    "EmployeeCount",
+    "Over18",
+    "StandardHours"
+  ],
+  "identifier_unique": {
+    "EmployeeNumber": 1470
+  },
+  "domain_violations": {
+    "age_below_18": 0,
+    "education_outside_1_5": 0,
+    "ordinal_scale_outside_1_4": 0,
+    "job_level_outside_1_5": 0,
+    "performance_rating_outside_3_4": 0,
+    "negative_values": 0,
+    "role_tenure_exceeds_company": 0,
+    "manager_tenure_exceeds_company": 0,
+    "promotion_tenure_exceeds_company": 0
+  },
+  "model_candidate_features": [
+    "BusinessTravel",
+    "DailyRate",
+    "Department",
+    "DistanceFromHome",
+    "Education",
+    "EducationField",
+    "EnvironmentSatisfaction",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobRole",
+    "JobSatisfaction",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "OverTime",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "attrition_rate_by_category": {
+    "BusinessTravel": {
+      "Non-Travel": {
+        "count": 150,
+        "yes": 12,
+        "rate_pct": 8.0
+      },
+      "Travel_Frequently": {
+        "count": 277,
+        "yes": 69,
+        "rate_pct": 24.91
+      },
+      "Travel_Rarely": {
+        "count": 1043,
+        "yes": 156,
+        "rate_pct": 14.96
+      }
+    },
+    "Department": {
+      "Human Resources": {
+        "count": 63,
+        "yes": 12,
+        "rate_pct": 19.05
+      },
+      "Research & Development": {
+        "count": 961,
+        "yes": 133,
+        "rate_pct": 13.84
+      },
+      "Sales": {
+        "count": 446,
+        "yes": 92,
+        "rate_pct": 20.63
+      }
+    },
+    "EducationField": {
+      "Life Sciences": {
+        "count": 606,
+        "yes": 89,
+        "rate_pct": 14.69
+      },
+      "Marketing": {
+        "count": 159,
+        "yes": 35,
+        "rate_pct": 22.01
+      },
+      "Medical": {
+        "count": 464,
+        "yes": 63,
+        "rate_pct": 13.58
+      },
+      "Other": {
+        "count": 82,
+        "yes": 11,
+        "rate_pct": 13.41
+      },
+      "Technical Degree": {
+        "count": 132,
+        "yes": 32,
+        "rate_pct": 24.24
+      }
+    },
+    "Gender": {
+      "Female": {
+        "count": 588,
+        "yes": 87,
+        "rate_pct": 14.8
+      },
+      "Male": {
+        "count": 882,
+        "yes": 150,
+        "rate_pct": 17.01
+      }
+    },
+    "JobRole": {
+      "Healthcare Representative": {
+        "count": 131,
+        "yes": 9,
+        "rate_pct": 6.87
+      },
+      "Human Resources": {
+        "count": 52,
+        "yes": 12,
+        "rate_pct": 23.08
+      },
+      "Laboratory Technician": {
+        "count": 259,
+        "yes": 62,
+        "rate_pct": 23.94
+      },
+      "Manager": {
+        "count": 102,
+        "yes": 5,
+        "rate_pct": 4.9
+      },
+      "Manufacturing Director": {
+        "count": 145,
+        "yes": 10,
+        "rate_pct": 6.9
+      },
+      "Research Director": {
+        "count": 80,
+        "yes": 2,
+        "rate_pct": 2.5
+      },
+      "Research Scientist": {
+        "count": 292,
+        "yes": 47,
+        "rate_pct": 16.1
+      },
+      "Sales Executive": {
+        "count": 326,
+        "yes": 57,
+        "rate_pct": 17.48
+      },
+      "Sales Representative": {
+        "count": 83,
+        "yes": 33,
+        "rate_pct": 39.76
+      }
+    },
+    "MaritalStatus": {
+      "Divorced": {
+        "count": 327,
+        "yes": 33,
+        "rate_pct": 10.09
+      },
+      "Married": {
+        "count": 673,
+        "yes": 84,
+        "rate_pct": 12.48
+      },
+      "Single": {
+        "count": 470,
+        "yes": 120,
+        "rate_pct": 25.53
+      }
+    },
+    "Over18": {
+      "Y": {
+        "count": 1470,
+        "yes": 237,
+        "rate_pct": 16.12
+      }
+    },
+    "OverTime": {
+      "No": {
+        "count": 1054,
+        "yes": 110,
+        "rate_pct": 10.44
+      },
+      "Yes": {
+        "count": 416,
+        "yes": 127,
+        "rate_pct": 30.53
+      }
+    }
+  }
+}

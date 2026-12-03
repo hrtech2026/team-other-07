@@ -1,0 +1,261 @@
+{
+  "data_split": "train only; out-of-fold probabilities from 5-fold stratified CV",
+  "train_rows": 1176,
+  "train_positive_count": 190,
+  "random_state": 42,
+  "thresholds": [
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "threshold_selection": "none; table is descriptive, no threshold was selected",
+  "models": {
+    "logistic_regression": {
+      "oof_average_precision": 0.5828563966343141,
+      "oof_roc_auc": 0.8230383260382192,
+      "threshold_sensitivity": [
+        {
+          "threshold": 0.2,
+          "precision": 0.24293785310734464,
+          "recall": 0.9052631578947369,
+          "f1": 0.3830734966592428,
+          "false_positives": 536,
+          "false_negatives": 18,
+          "true_positives": 172,
+          "true_negatives": 450,
+          "flagged_count": 708
+        },
+        {
+          "threshold": 0.3,
+          "precision": 0.27710843373493976,
+          "recall": 0.8473684210526315,
+          "f1": 0.4176394293125811,
+          "false_positives": 420,
+          "false_negatives": 29,
+          "true_positives": 161,
+          "true_negatives": 566,
+          "flagged_count": 581
+        },
+        {
+          "threshold": 0.4,
+          "precision": 0.3227176220806794,
+          "recall": 0.8,
+          "f1": 0.4599092284417549,
+          "false_positives": 319,
+          "false_negatives": 38,
+          "true_positives": 152,
+          "true_negatives": 667,
+          "flagged_count": 471
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.38005390835579517,
+          "recall": 0.7421052631578947,
+          "f1": 0.5026737967914439,
+          "false_positives": 230,
+          "false_negatives": 49,
+          "true_positives": 141,
+          "true_negatives": 756,
+          "flagged_count": 371
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.4421052631578947,
+          "recall": 0.6631578947368421,
+          "f1": 0.5305263157894737,
+          "false_positives": 159,
+          "false_negatives": 64,
+          "true_positives": 126,
+          "true_negatives": 827,
+          "flagged_count": 285
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.5323383084577115,
+          "recall": 0.5631578947368421,
+          "f1": 0.5473145780051151,
+          "false_positives": 94,
+          "false_negatives": 83,
+          "true_positives": 107,
+          "true_negatives": 892,
+          "flagged_count": 201
+        }
+      ],
+      "calibration": {
+        "brier_score": 0.1605663812224319,
+        "log_loss": 0.4848129943569074,
+        "expected_calibration_error_5_bins": 0.19879108643546922,
+        "bins": [
+          {
+            "bin": 1,
+            "count": 236,
+            "observed_rate": 0.03389830508474576,
+            "mean_probability": 0.03661362860124763,
+            "min_probability": 0.00048679725159722013,
+            "max_probability": 0.07374523546150205
+          },
+          {
+            "bin": 2,
+            "count": 235,
+            "observed_rate": 0.0425531914893617,
+            "mean_probability": 0.13261709099681226,
+            "min_probability": 0.07400988394813007,
+            "max_probability": 0.20182770064712502
+          },
+          {
+            "bin": 3,
+            "count": 235,
+            "observed_rate": 0.0851063829787234,
+            "mean_probability": 0.29778075149298605,
+            "min_probability": 0.20243050460882112,
+            "max_probability": 0.40115407616928656
+          },
+          {
+            "bin": 4,
+            "count": 235,
+            "observed_rate": 0.1702127659574468,
+            "mean_probability": 0.5261952221870383,
+            "min_probability": 0.40198854148047486,
+            "max_probability": 0.6639348912904048
+          },
+          {
+            "bin": 5,
+            "count": 235,
+            "observed_rate": 0.4765957446808511,
+            "mean_probability": 0.8099494940389821,
+            "min_probability": 0.6640126243265567,
+            "max_probability": 0.9830894265042454
+          }
+        ]
+      }
+    },
+    "random_forest": {
+      "oof_average_precision": 0.5281913286291874,
+      "oof_roc_auc": 0.7913312693498453,
+      "threshold_sensitivity": [
+        {
+          "threshold": 0.2,
+          "precision": 0.3211009174311927,
+          "recall": 0.7368421052631579,
+          "f1": 0.4472843450479233,
+          "false_positives": 296,
+          "false_negatives": 50,
+          "true_positives": 140,
+          "true_negatives": 690,
+          "flagged_count": 436
+        },
+        {
+          "threshold": 0.3,
+          "precision": 0.4533333333333333,
+          "recall": 0.5368421052631579,
+          "f1": 0.491566265060241,
+          "false_positives": 123,
+          "false_negatives": 88,
+          "true_positives": 102,
+          "true_negatives": 863,
+          "flagged_count": 225
+        },
+        {
+          "threshold": 0.4,
+          "precision": 0.625,
+          "recall": 0.3684210526315789,
+          "f1": 0.46357615894039733,
+          "false_positives": 42,
+          "false_negatives": 120,
+          "true_positives": 70,
+          "true_negatives": 944,
+          "flagged_count": 112
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.7313432835820896,
+          "recall": 0.2578947368421053,
+          "f1": 0.38132295719844356,
+          "false_positives": 18,
+          "false_negatives": 141,
+          "true_positives": 49,
+          "true_negatives": 968,
+          "flagged_count": 67
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.8709677419354839,
+          "recall": 0.14210526315789473,
+          "f1": 0.24434389140271492,
+          "false_positives": 4,
+          "false_negatives": 163,
+          "true_positives": 27,
+          "true_negatives": 982,
+          "flagged_count": 31
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.9,
+          "recall": 0.04736842105263158,
+          "f1": 0.09,
+          "false_positives": 1,
+          "false_negatives": 181,
+          "true_positives": 9,
+          "true_negatives": 985,
+          "flagged_count": 10
+        }
+      ],
+      "calibration": {
+        "brier_score": 0.10872097212315154,
+        "log_loss": 0.3656681313206985,
+        "expected_calibration_error_5_bins": 0.04344026878673758,
+        "bins": [
+          {
+            "bin": 1,
+            "count": 236,
+            "observed_rate": 0.038135593220338986,
+            "mean_probability": 0.06610653858591581,
+            "min_probability": 0.010391389474784317,
+            "max_probability": 0.09127604212724785
+          },
+          {
+            "bin": 2,
+            "count": 235,
+            "observed_rate": 0.059574468085106386,
+            "mean_probability": 0.11449862963594186,
+            "min_probability": 0.0913445333789651,
+            "max_probability": 0.1365628084526694
+          },
+          {
+            "bin": 3,
+            "count": 235,
+            "observed_rate": 0.09787234042553192,
+            "mean_probability": 0.16107482581112334,
+            "min_probability": 0.13667477038176157,
+            "max_probability": 0.19161025288249411
+          },
+          {
+            "bin": 4,
+            "count": 235,
+            "observed_rate": 0.1702127659574468,
+            "mean_probability": 0.23315683497267073,
+            "min_probability": 0.19165168601332028,
+            "max_probability": 0.2919619098970711
+          },
+          {
+            "bin": 5,
+            "count": 235,
+            "observed_rate": 0.4425531914893617,
+            "mean_probability": 0.43432768196472626,
+            "min_probability": 0.2943468875283852,
+            "max_probability": 0.811608111482563
+          }
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Thresholds are compared on OOF predictions from the same training sample; the table is diagnostic, not an unbiased estimate after threshold selection.",
+    "No costs for false positives and false negatives were provided, so no operating threshold is chosen.",
+    "Calibration summaries are exploratory on a small synthetic dataset and do not establish reliable real-world probabilities.",
+    "The held-out test set is not scored by this analysis."
+  ]
+}

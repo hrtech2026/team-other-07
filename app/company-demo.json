@@ -1,0 +1,3302 @@
+[
+  {
+    "EmployeeNumber": "1",
+    "FullName": "Иванов Илья Викторович",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "7",
+    "YearsInCurrentRole": "2",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 87.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 86.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 91.7
+      },
+      {
+        "month": "2026-10-31",
+        "value": 91.0
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "2",
+    "FullName": "Иванова Валентина Сергеевна",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "10",
+    "YearsInCurrentRole": "6",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 85.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 91.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 91.2
+      },
+      {
+        "month": "2026-10-31",
+        "value": 97.8
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "3",
+    "FullName": "Петров Максим Павлович",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "4",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 87.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 96.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 102.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 98.2
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "4",
+    "FullName": "Петрова Ирина Ивановна",
+    "Department": "Sales",
+    "JobRole": "Sales Representative",
+    "YearsAtCompany": "7",
+    "YearsInCurrentRole": "2",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 95.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 95.7
+      },
+      {
+        "month": "2026-10-21",
+        "value": 88.2
+      },
+      {
+        "month": "2026-10-31",
+        "value": 102.3
+      }
+    ],
+    "review": {
+      "status": "В работе",
+      "note": "Запрошен контекст у руководителя. Обсудить нагрузку на встрече 2 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "5",
+    "FullName": "Смирнов Андрей Евгеньевич",
+    "Department": "Sales",
+    "JobRole": "Sales Executive",
+    "YearsAtCompany": "5",
+    "YearsInCurrentRole": "1",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 95.2
+      },
+      {
+        "month": "2026-10-14",
+        "value": 88.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 91.4
+      },
+      {
+        "month": "2026-10-31",
+        "value": 102.7
+      }
+    ],
+    "review": {
+      "status": "Новый",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "6",
+    "FullName": "Смирнова Вера Алексеевна",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "0",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 110.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 89.5
+      },
+      {
+        "month": "2026-10-21",
+        "value": 98.9
+      },
+      {
+        "month": "2026-10-31",
+        "value": 91.6
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "7",
+    "FullName": "Кузнецов Алексей Викторович",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "7",
+    "YearsInCurrentRole": "3",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 99.3
+      },
+      {
+        "month": "2026-10-14",
+        "value": 91.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 93.9
+      },
+      {
+        "month": "2026-10-31",
+        "value": 111.9
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "8",
+    "FullName": "Кузнецова Диана Ивановна",
+    "Department": "Sales",
+    "JobRole": "Sales Representative",
+    "YearsAtCompany": "9",
+    "YearsInCurrentRole": "0",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 106.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 100.8
+      },
+      {
+        "month": "2026-10-21",
+        "value": 108.5
+      },
+      {
+        "month": "2026-10-31",
+        "value": 103.8
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "9",
+    "FullName": "Попов Егор Александрович",
+    "Department": "Sales",
+    "JobRole": "Sales Executive",
+    "YearsAtCompany": "1",
+    "YearsInCurrentRole": "1",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 104.6
+      },
+      {
+        "month": "2026-10-14",
+        "value": 86.8
+      },
+      {
+        "month": "2026-10-21",
+        "value": 108.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 95.0
+      }
+    ],
+    "review": {
+      "status": "В работе",
+      "note": "Запрошен контекст у руководителя. Обсудить нагрузку на встрече 2 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "10",
+    "FullName": "Попова Татьяна Павловна",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "5",
+    "YearsInCurrentRole": "1",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 90.4
+      },
+      {
+        "month": "2026-10-14",
+        "value": 91.3
+      },
+      {
+        "month": "2026-10-21",
+        "value": 100.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 101.4
+      }
+    ],
+    "review": {
+      "status": "Новый",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "11",
+    "FullName": "Соколов Пётр Олегович",
+    "Department": "Sales",
+    "JobRole": "Sales Representative",
+    "YearsAtCompany": "1",
+    "YearsInCurrentRole": "1",
+    "OverTime": "Yes",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 92.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 99.7
+      },
+      {
+        "month": "2026-10-21",
+        "value": 98.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 99.9
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "12",
+    "FullName": "Соколова Ангелина Андреевна",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "2",
+    "YearsInCurrentRole": "0",
+    "OverTime": "Yes",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 111.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 100.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 96.0
+      },
+      {
+        "month": "2026-10-31",
+        "value": 97.4
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "13",
+    "FullName": "Лебедев Тимофей Михайлович",
+    "Department": "Sales",
+    "JobRole": "Sales Representative",
+    "YearsAtCompany": "3",
+    "YearsInCurrentRole": "2",
+    "OverTime": "Yes",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 105.5
+      },
+      {
+        "month": "2026-10-14",
+        "value": 107.3
+      },
+      {
+        "month": "2026-10-21",
+        "value": 101.7
+      },
+      {
+        "month": "2026-10-31",
+        "value": 107.2
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "14",
+    "FullName": "Лебедева Марина Игоревна",
+    "Department": "Sales",
+    "JobRole": "Sales Representative",
+    "YearsAtCompany": "12",
+    "YearsInCurrentRole": "6",
+    "OverTime": "Yes",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 104.3
+      },
+      {
+        "month": "2026-10-14",
+        "value": 106.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 107.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 94.3
+      }
+    ],
+    "review": {
+      "status": "В работе",
+      "note": "Запрошен контекст у руководителя. Обсудить нагрузку на встрече 2 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "15",
+    "FullName": "Козлов Антон Александрович",
+    "Department": "Sales",
+    "JobRole": "Sales Executive",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "2",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 93.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 87.8
+      },
+      {
+        "month": "2026-10-21",
+        "value": 101.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 105.4
+      }
+    ],
+    "review": {
+      "status": "Новый",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "16",
+    "FullName": "Козлова Мария Сергеевна",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "5",
+    "YearsInCurrentRole": "1",
+    "OverTime": "Yes",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 105.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 108.8
+      },
+      {
+        "month": "2026-10-21",
+        "value": 107.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 86.1
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "17",
+    "FullName": "Новиков Даниил Олегович",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "9",
+    "YearsInCurrentRole": "3",
+    "OverTime": "Yes",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 85.3
+      },
+      {
+        "month": "2026-10-14",
+        "value": 104.6
+      },
+      {
+        "month": "2026-10-21",
+        "value": 92.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 91.6
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "18",
+    "FullName": "Новикова Диана Игоревна",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "5",
+    "YearsInCurrentRole": "3",
+    "OverTime": "Yes",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 98.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 108.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 109.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 91.3
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "19",
+    "FullName": "Морозов Егор Викторович",
+    "Department": "Sales",
+    "JobRole": "Sales Representative",
+    "YearsAtCompany": "9",
+    "YearsInCurrentRole": "4",
+    "OverTime": "Yes",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 106.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 112.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 110.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 88.7
+      }
+    ],
+    "review": {
+      "status": "В работе",
+      "note": "Запрошен контекст у руководителя. Обсудить нагрузку на встрече 2 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "20",
+    "FullName": "Морозова Маргарита Михайловна",
+    "Department": "Sales",
+    "JobRole": "Sales Executive",
+    "YearsAtCompany": "12",
+    "YearsInCurrentRole": "7",
+    "OverTime": "Yes",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 103.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 97.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 102.2
+      },
+      {
+        "month": "2026-10-31",
+        "value": 109.5
+      }
+    ],
+    "review": {
+      "status": "Новый",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "21",
+    "FullName": "Волков Фёдор Владимирович",
+    "Department": "Sales",
+    "JobRole": "Sales Executive",
+    "YearsAtCompany": "1",
+    "YearsInCurrentRole": "0",
+    "OverTime": "Yes",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 111.7
+      },
+      {
+        "month": "2026-10-14",
+        "value": 89.3
+      },
+      {
+        "month": "2026-10-21",
+        "value": 89.2
+      },
+      {
+        "month": "2026-10-31",
+        "value": 90.9
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "22",
+    "FullName": "Волкова Вероника Ивановна",
+    "Department": "Sales",
+    "JobRole": "Sales Representative",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "11",
+    "OverTime": "Yes",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 107.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 107.7
+      },
+      {
+        "month": "2026-10-21",
+        "value": 93.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 93.6
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "23",
+    "FullName": "Алексеев Максим Петрович",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "6",
+    "YearsInCurrentRole": "5",
+    "OverTime": "Yes",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 108.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 96.7
+      },
+      {
+        "month": "2026-10-21",
+        "value": 102.7
+      },
+      {
+        "month": "2026-10-31",
+        "value": 92.9
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "24",
+    "FullName": "Алексеева Юлия Александровна",
+    "Department": "Sales",
+    "JobRole": "Sales Executive",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "4",
+    "OverTime": "Yes",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 108.7
+      },
+      {
+        "month": "2026-10-14",
+        "value": 103.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 111.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 100.4
+      }
+    ],
+    "review": {
+      "status": "В работе",
+      "note": "Запрошен контекст у руководителя. Обсудить нагрузку на встрече 2 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "25",
+    "FullName": "Семёнов Станислав Владимирович",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "11",
+    "OverTime": "Yes",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 109.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 109.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 85.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 93.0
+      }
+    ],
+    "review": {
+      "status": "Новый",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "26",
+    "FullName": "Семёнова Галина Александровна",
+    "Department": "Sales",
+    "JobRole": "Sales Representative",
+    "YearsAtCompany": "3",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 93.7
+      },
+      {
+        "month": "2026-10-14",
+        "value": 111.8
+      },
+      {
+        "month": "2026-10-21",
+        "value": 99.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 99.8
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "27",
+    "FullName": "Егоров Илья Алексеевич",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "2",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 103.6
+      },
+      {
+        "month": "2026-10-14",
+        "value": 91.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 97.0
+      },
+      {
+        "month": "2026-10-31",
+        "value": 97.7
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "28",
+    "FullName": "Егорова Ольга Петровна",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "10",
+    "YearsInCurrentRole": "3",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 102.4
+      },
+      {
+        "month": "2026-10-14",
+        "value": 91.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 103.5
+      },
+      {
+        "month": "2026-10-31",
+        "value": 103.7
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "29",
+    "FullName": "Павлов Иван Сергеевич",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "6",
+    "YearsInCurrentRole": "5",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 89.7
+      },
+      {
+        "month": "2026-10-14",
+        "value": 101.8
+      },
+      {
+        "month": "2026-10-21",
+        "value": 94.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 89.4
+      }
+    ],
+    "review": {
+      "status": "В работе",
+      "note": "Запрошен контекст у руководителя. Обсудить нагрузку на встрече 2 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "30",
+    "FullName": "Павлова Яна Александровна",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "9",
+    "YearsInCurrentRole": "8",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 102.2
+      },
+      {
+        "month": "2026-10-14",
+        "value": 108.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 108.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 106.4
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "31",
+    "FullName": "Ковалёв Илья Павлович",
+    "Department": "Sales",
+    "JobRole": "Sales Representative",
+    "YearsAtCompany": "7",
+    "YearsInCurrentRole": "6",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 92.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 109.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 95.2
+      },
+      {
+        "month": "2026-10-31",
+        "value": 108.7
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "32",
+    "FullName": "Ковалёва Кристина Александровна",
+    "Department": "Sales",
+    "JobRole": "Sales Executive",
+    "YearsAtCompany": "2",
+    "YearsInCurrentRole": "0",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 94.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 102.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 94.4
+      },
+      {
+        "month": "2026-10-31",
+        "value": 102.6
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "33",
+    "FullName": "Степанов Алексей Павлович",
+    "Department": "Sales",
+    "JobRole": "Sales Executive",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 100.5
+      },
+      {
+        "month": "2026-10-14",
+        "value": 89.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 88.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 105.5
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "34",
+    "FullName": "Степанова Любовь Павловна",
+    "Department": "Sales",
+    "JobRole": "Sales Representative",
+    "YearsAtCompany": "2",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 100.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 107.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 86.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 89.7
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "35",
+    "FullName": "Николаев Юрий Александрович",
+    "Department": "Sales",
+    "JobRole": "Manager",
+    "YearsAtCompany": "10",
+    "YearsInCurrentRole": "0",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 102.6
+      },
+      {
+        "month": "2026-10-14",
+        "value": 91.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 96.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 104.3
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "36",
+    "FullName": "Николаева Полина Алексеевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "3",
+    "YearsInCurrentRole": "0",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 90.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 97.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 110.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 98.6
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "37",
+    "FullName": "Орлов Сергей Александрович",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "1",
+    "YearsInCurrentRole": "0",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 106.5
+      },
+      {
+        "month": "2026-10-14",
+        "value": 98.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 105.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 91.8
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "38",
+    "FullName": "Орлова Вера Викторовна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "0",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 108.7
+      },
+      {
+        "month": "2026-10-14",
+        "value": 100.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 99.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 106.3
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "39",
+    "FullName": "Андреев Руслан Иванович",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "12",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 94.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 104.7
+      },
+      {
+        "month": "2026-10-21",
+        "value": 89.4
+      },
+      {
+        "month": "2026-10-31",
+        "value": 85.9
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "40",
+    "FullName": "Андреева Ирина Викторовна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "8",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 95.3
+      },
+      {
+        "month": "2026-10-14",
+        "value": 109.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 95.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 92.5
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "41",
+    "FullName": "Макаров Тимофей Павлович",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "8",
+    "YearsInCurrentRole": "7",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 93.3
+      },
+      {
+        "month": "2026-10-14",
+        "value": 107.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 109.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 107.2
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "42",
+    "FullName": "Макарова Людмила Владимировна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "8",
+    "YearsInCurrentRole": "3",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 91.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 107.3
+      },
+      {
+        "month": "2026-10-21",
+        "value": 88.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 107.2
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "43",
+    "FullName": "Захаров Тимофей Игоревич",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "10",
+    "YearsInCurrentRole": "8",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 101.3
+      },
+      {
+        "month": "2026-10-14",
+        "value": 93.6
+      },
+      {
+        "month": "2026-10-21",
+        "value": 87.7
+      },
+      {
+        "month": "2026-10-31",
+        "value": 106.5
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "44",
+    "FullName": "Захарова Мария Александровна",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "3",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 102.4
+      },
+      {
+        "month": "2026-10-14",
+        "value": 95.6
+      },
+      {
+        "month": "2026-10-21",
+        "value": 98.0
+      },
+      {
+        "month": "2026-10-31",
+        "value": 96.1
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "45",
+    "FullName": "Зайцев Тимофей Николаевич",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "9",
+    "YearsInCurrentRole": "4",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 101.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 85.3
+      },
+      {
+        "month": "2026-10-21",
+        "value": 86.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 103.6
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "46",
+    "FullName": "Зайцева Жанна Дмитриевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "5",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 102.6
+      },
+      {
+        "month": "2026-10-14",
+        "value": 103.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 98.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 90.5
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "47",
+    "FullName": "Соловьёв Дмитрий Игоревич",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "2",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 111.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 102.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 102.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 105.4
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "48",
+    "FullName": "Соловьёва Наталья Дмитриевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "6",
+    "YearsInCurrentRole": "4",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 85.7
+      },
+      {
+        "month": "2026-10-14",
+        "value": 99.6
+      },
+      {
+        "month": "2026-10-21",
+        "value": 90.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 103.3
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "49",
+    "FullName": "Борисов Артём Сергеевич",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "10",
+    "YearsInCurrentRole": "7",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 108.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 97.8
+      },
+      {
+        "month": "2026-10-21",
+        "value": 91.9
+      },
+      {
+        "month": "2026-10-31",
+        "value": 104.7
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "50",
+    "FullName": "Борисова Зинаида Павловна",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "12",
+    "YearsInCurrentRole": "6",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 91.3
+      },
+      {
+        "month": "2026-10-14",
+        "value": 87.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 101.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 102.8
+      }
+    ],
+    "review": {
+      "status": "Новый",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "51",
+    "FullName": "Яковлев Константин Николаевич",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 103.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 93.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 101.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 100.9
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "52",
+    "FullName": "Яковлева Юлия Дмитриевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "5",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 91.2
+      },
+      {
+        "month": "2026-10-14",
+        "value": 87.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 109.2
+      },
+      {
+        "month": "2026-10-31",
+        "value": 88.8
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "53",
+    "FullName": "Григорьев Алексей Павлович",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "10",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 99.5
+      },
+      {
+        "month": "2026-10-14",
+        "value": 105.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 91.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 90.7
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "54",
+    "FullName": "Григорьева Людмила Викторовна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "5",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 92.3
+      },
+      {
+        "month": "2026-10-14",
+        "value": 86.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 94.0
+      },
+      {
+        "month": "2026-10-31",
+        "value": 97.1
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "55",
+    "FullName": "Романов Максим Дмитриевич",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "12",
+    "YearsInCurrentRole": "5",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 99.6
+      },
+      {
+        "month": "2026-10-14",
+        "value": 96.7
+      },
+      {
+        "month": "2026-10-21",
+        "value": 87.5
+      },
+      {
+        "month": "2026-10-31",
+        "value": 98.3
+      }
+    ],
+    "review": {
+      "status": "Новый",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "56",
+    "FullName": "Романова Наталья Олеговна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "8",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 105.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 109.8
+      },
+      {
+        "month": "2026-10-21",
+        "value": 88.0
+      },
+      {
+        "month": "2026-10-31",
+        "value": 88.0
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "57",
+    "FullName": "Воробьёв Глеб Евгеньевич",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "7",
+    "YearsInCurrentRole": "4",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 94.4
+      },
+      {
+        "month": "2026-10-14",
+        "value": 95.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 92.5
+      },
+      {
+        "month": "2026-10-31",
+        "value": 109.5
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "58",
+    "FullName": "Воробьёва Лариса Дмитриевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "7",
+    "YearsInCurrentRole": "3",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 97.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 97.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 92.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 85.5
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "59",
+    "FullName": "Сергеев Денис Дмитриевич",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "8",
+    "YearsInCurrentRole": "7",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 103.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 101.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 109.4
+      },
+      {
+        "month": "2026-10-31",
+        "value": 90.6
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "60",
+    "FullName": "Сергеева Софья Евгеньевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "6",
+    "YearsInCurrentRole": "5",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 100.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 86.6
+      },
+      {
+        "month": "2026-10-21",
+        "value": 104.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 94.5
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "61",
+    "FullName": "Киселёв Денис Владимирович",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "9",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 102.7
+      },
+      {
+        "month": "2026-10-14",
+        "value": 111.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 88.4
+      },
+      {
+        "month": "2026-10-31",
+        "value": 96.3
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "62",
+    "FullName": "Киселёва Полина Игоревна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "7",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 110.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 99.8
+      },
+      {
+        "month": "2026-10-21",
+        "value": 89.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 95.4
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "63",
+    "FullName": "Фролов Фёдор Петрович",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "8",
+    "YearsInCurrentRole": "8",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 99.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 85.3
+      },
+      {
+        "month": "2026-10-21",
+        "value": 108.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 109.5
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "64",
+    "FullName": "Фролова Инна Дмитриевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 91.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 107.6
+      },
+      {
+        "month": "2026-10-21",
+        "value": 91.9
+      },
+      {
+        "month": "2026-10-31",
+        "value": 98.0
+      }
+    ],
+    "review": {
+      "status": "В работе",
+      "note": "Запрошен контекст у руководителя. Обсудить нагрузку на встрече 2 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "65",
+    "FullName": "Александров Максим Иванович",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "9",
+    "YearsInCurrentRole": "7",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 89.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 90.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 92.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 101.2
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "66",
+    "FullName": "Александрова Мария Ивановна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "10",
+    "YearsInCurrentRole": "5",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 97.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 97.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 109.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 99.1
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "67",
+    "FullName": "Дмитриев Владислав Иванович",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "12",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 93.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 100.5
+      },
+      {
+        "month": "2026-10-21",
+        "value": 104.4
+      },
+      {
+        "month": "2026-10-31",
+        "value": 107.2
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "68",
+    "FullName": "Дмитриева Лидия Дмитриевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "11",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 110.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 96.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 97.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 92.4
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "69",
+    "FullName": "Королёв Егор Игоревич",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "8",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 106.2
+      },
+      {
+        "month": "2026-10-14",
+        "value": 111.6
+      },
+      {
+        "month": "2026-10-21",
+        "value": 101.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 96.9
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "70",
+    "FullName": "Королёва Ульяна Олеговна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "6",
+    "YearsInCurrentRole": "5",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 91.4
+      },
+      {
+        "month": "2026-10-14",
+        "value": 104.7
+      },
+      {
+        "month": "2026-10-21",
+        "value": 96.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 99.2
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "71",
+    "FullName": "Гусев Даниил Николаевич",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "5",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 94.6
+      },
+      {
+        "month": "2026-10-14",
+        "value": 87.6
+      },
+      {
+        "month": "2026-10-21",
+        "value": 110.2
+      },
+      {
+        "month": "2026-10-31",
+        "value": 88.1
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "72",
+    "FullName": "Гусева Елизавета Викторовна",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "5",
+    "YearsInCurrentRole": "0",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 89.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 111.8
+      },
+      {
+        "month": "2026-10-21",
+        "value": 98.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 101.3
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "73",
+    "FullName": "Титов Владимир Михайлович",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "6",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 111.5
+      },
+      {
+        "month": "2026-10-14",
+        "value": 111.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 87.5
+      },
+      {
+        "month": "2026-10-31",
+        "value": 85.3
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "74",
+    "FullName": "Титова Лариса Павловна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "10",
+    "YearsInCurrentRole": "9",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 87.2
+      },
+      {
+        "month": "2026-10-14",
+        "value": 103.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 100.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 95.0
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "75",
+    "FullName": "Крылов Тимофей Андреевич",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "5",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 108.6
+      },
+      {
+        "month": "2026-10-14",
+        "value": 95.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 109.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 104.1
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "76",
+    "FullName": "Крылова Марина Владимировна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "8",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 87.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 106.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 95.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 102.9
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "77",
+    "FullName": "Максимов Глеб Иванович",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "7",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 98.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 87.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 109.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 107.2
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "78",
+    "FullName": "Максимова Алина Евгеньевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "7",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 101.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 86.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 99.4
+      },
+      {
+        "month": "2026-10-31",
+        "value": 88.8
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "79",
+    "FullName": "Власов Никита Евгеньевич",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "10",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 108.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 111.5
+      },
+      {
+        "month": "2026-10-21",
+        "value": 106.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 99.8
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "80",
+    "FullName": "Власова Нина Дмитриевна",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "1",
+    "YearsInCurrentRole": "0",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 97.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 85.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 103.5
+      },
+      {
+        "month": "2026-10-31",
+        "value": 104.1
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "81",
+    "FullName": "Фомин Дмитрий Олегович",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "6",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 85.4
+      },
+      {
+        "month": "2026-10-14",
+        "value": 91.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 92.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 94.4
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "82",
+    "FullName": "Фомина Татьяна Владимировна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "0",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 110.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 90.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 109.0
+      },
+      {
+        "month": "2026-10-31",
+        "value": 96.5
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "83",
+    "FullName": "Васильев Степан Михайлович",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "4",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 102.5
+      },
+      {
+        "month": "2026-10-14",
+        "value": 92.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 93.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 88.0
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "84",
+    "FullName": "Васильева Лариса Андреевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "12",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 92.0
+      },
+      {
+        "month": "2026-10-14",
+        "value": 111.6
+      },
+      {
+        "month": "2026-10-21",
+        "value": 101.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 94.6
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "85",
+    "FullName": "Белов Лев Петрович",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 91.7
+      },
+      {
+        "month": "2026-10-14",
+        "value": 102.5
+      },
+      {
+        "month": "2026-10-21",
+        "value": 110.9
+      },
+      {
+        "month": "2026-10-31",
+        "value": 89.6
+      }
+    ],
+    "review": {
+      "status": "Новый",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "86",
+    "FullName": "Белова Светлана Александровна",
+    "Department": "Research & Development",
+    "JobRole": "Research Scientist",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "10",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 96.9
+      },
+      {
+        "month": "2026-10-14",
+        "value": 91.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 85.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 100.0
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "87",
+    "FullName": "Тарасов Кирилл Иванович",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "2",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 88.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 110.7
+      },
+      {
+        "month": "2026-10-21",
+        "value": 108.5
+      },
+      {
+        "month": "2026-10-31",
+        "value": 92.7
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "88",
+    "FullName": "Тарасова Кристина Викторовна",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "0",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 87.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 105.7
+      },
+      {
+        "month": "2026-10-21",
+        "value": 88.4
+      },
+      {
+        "month": "2026-10-31",
+        "value": 86.9
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "89",
+    "FullName": "Маслов Павел Алексеевич",
+    "Department": "Research & Development",
+    "JobRole": "Laboratory Technician",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "9",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 93.3
+      },
+      {
+        "month": "2026-10-14",
+        "value": 92.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 108.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 103.9
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "90",
+    "FullName": "Маслова Лариса Николаевна",
+    "Department": "Research & Development",
+    "JobRole": "Research Director",
+    "YearsAtCompany": "11",
+    "YearsInCurrentRole": "8",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 93.3
+      },
+      {
+        "month": "2026-10-14",
+        "value": 96.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 90.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 109.7
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "91",
+    "FullName": "Денисов Дмитрий Михайлович",
+    "Department": "Human Resources",
+    "JobRole": "Human Resources",
+    "YearsAtCompany": "2",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 97.5
+      },
+      {
+        "month": "2026-10-14",
+        "value": 94.4
+      },
+      {
+        "month": "2026-10-21",
+        "value": 103.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 97.5
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "92",
+    "FullName": "Денисова Алина Александровна",
+    "Department": "Human Resources",
+    "JobRole": "Human Resources",
+    "YearsAtCompany": "6",
+    "YearsInCurrentRole": "5",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 106.1
+      },
+      {
+        "month": "2026-10-14",
+        "value": 96.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 97.5
+      },
+      {
+        "month": "2026-10-31",
+        "value": 94.3
+      }
+    ],
+    "review": {
+      "status": "Проверено",
+      "note": "Проведена беседа 23 октября. Контекст проверен, повторная встреча 6 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "93",
+    "FullName": "Гаврилов Борис Александрович",
+    "Department": "Human Resources",
+    "JobRole": "Human Resources",
+    "YearsAtCompany": "10",
+    "YearsInCurrentRole": "6",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 104.6
+      },
+      {
+        "month": "2026-10-14",
+        "value": 91.0
+      },
+      {
+        "month": "2026-10-21",
+        "value": 97.5
+      },
+      {
+        "month": "2026-10-31",
+        "value": 107.6
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "94",
+    "FullName": "Гаврилова Людмила Андреевна",
+    "Department": "Human Resources",
+    "JobRole": "Human Resources",
+    "YearsAtCompany": "7",
+    "YearsInCurrentRole": "5",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 88.5
+      },
+      {
+        "month": "2026-10-14",
+        "value": 108.2
+      },
+      {
+        "month": "2026-10-21",
+        "value": 104.3
+      },
+      {
+        "month": "2026-10-31",
+        "value": 87.9
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "95",
+    "FullName": "Филиппов Алексей Михайлович",
+    "Department": "Human Resources",
+    "JobRole": "Human Resources",
+    "YearsAtCompany": "12",
+    "YearsInCurrentRole": "9",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 87.5
+      },
+      {
+        "month": "2026-10-14",
+        "value": 87.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 104.8
+      },
+      {
+        "month": "2026-10-31",
+        "value": 103.6
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "96",
+    "FullName": "Филиппова Карина Евгеньевна",
+    "Department": "Human Resources",
+    "JobRole": "Human Resources",
+    "YearsAtCompany": "2",
+    "YearsInCurrentRole": "1",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 106.8
+      },
+      {
+        "month": "2026-10-14",
+        "value": 103.6
+      },
+      {
+        "month": "2026-10-21",
+        "value": 86.6
+      },
+      {
+        "month": "2026-10-31",
+        "value": 100.5
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "97",
+    "FullName": "Ефимов Юрий Павлович",
+    "Department": "Human Resources",
+    "JobRole": "Human Resources",
+    "YearsAtCompany": "9",
+    "YearsInCurrentRole": "3",
+    "OverTime": "No",
+    "JobSatisfaction": "4",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 85.4
+      },
+      {
+        "month": "2026-10-14",
+        "value": 89.1
+      },
+      {
+        "month": "2026-10-21",
+        "value": 106.1
+      },
+      {
+        "month": "2026-10-31",
+        "value": 105.7
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "98",
+    "FullName": "Ефимова Людмила Сергеевна",
+    "Department": "Human Resources",
+    "JobRole": "Human Resources",
+    "YearsAtCompany": "12",
+    "YearsInCurrentRole": "10",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "4",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 85.6
+      },
+      {
+        "month": "2026-10-14",
+        "value": 103.9
+      },
+      {
+        "month": "2026-10-21",
+        "value": 108.9
+      },
+      {
+        "month": "2026-10-31",
+        "value": 90.9
+      }
+    ],
+    "review": {
+      "status": "Без сигналов",
+      "note": ""
+    }
+  },
+  {
+    "EmployeeNumber": "99",
+    "FullName": "Чернов Глеб Алексеевич",
+    "Department": "Human Resources",
+    "JobRole": "Human Resources",
+    "YearsAtCompany": "4",
+    "YearsInCurrentRole": "2",
+    "OverTime": "No",
+    "JobSatisfaction": "2",
+    "WorkLifeBalance": "3",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 110.7
+      },
+      {
+        "month": "2026-10-14",
+        "value": 100.7
+      },
+      {
+        "month": "2026-10-21",
+        "value": 111.0
+      },
+      {
+        "month": "2026-10-31",
+        "value": 97.9
+      }
+    ],
+    "review": {
+      "status": "В работе",
+      "note": "Запрошен контекст у руководителя. Обсудить нагрузку на встрече 2 ноября."
+    }
+  },
+  {
+    "EmployeeNumber": "100",
+    "FullName": "Чернова Юлия Ивановна",
+    "Department": "Human Resources",
+    "JobRole": "Human Resources",
+    "YearsAtCompany": "10",
+    "YearsInCurrentRole": "0",
+    "OverTime": "No",
+    "JobSatisfaction": "3",
+    "WorkLifeBalance": "2",
+    "kpi": [
+      {
+        "month": "2026-10-07",
+        "value": 101.6
+      },
+      {
+        "month": "2026-10-14",
+        "value": 102.5
+      },
+      {
+        "month": "2026-10-21",
+        "value": 95.0
+      },
+      {
+        "month": "2026-10-31",
+        "value": 109.0
+      }
+    ],
+    "review": {
+      "status": "Новый",
+      "note": ""
+    }
+  }
+]
